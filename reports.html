@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14283d">
+<title>Отчёты — ЛокоТопливо</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=0.10"><script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script></head>
+<body><div class="app"><aside class="sidebar">
+<a class="brand" href="index.html" aria-label="ЛокоТопливо — главная"><span class="brand-logo-wrap"><img class="brand-logo" src="assets/loko-logo-mark.png" alt=""></span><span><b class="brand-name">ЛокоТопливо</b><small class="brand-sub">МОНИТОРИНГ ТОПЛИВА</small></span></a>
+<div class="nav-caption">РАБОЧЕЕ ПРОСТРАНСТВО</div><nav class="nav">
+<a class="" href="index.html"><span class="nav-icon">▦</span>Главная</a>
+<a class="" href="history.html"><span class="nav-icon">◷</span>История</a>
+<a class="" href="diagnostics.html"><span class="nav-icon">⌁</span>Диагностика</a>
+<a class="active" href="reports.html"><span class="nav-icon">▤</span>Отчёты</a></nav>
+<div class="nav-separator"></div><div class="nav-caption">СИСТЕМА</div><nav class="nav">
+<a class="" href="settings.html"><span class="nav-icon">⚙</span>Настройки</a></nav>
+<button class="theme-control theme-toggle" type="button"><span class="theme-control-icon">◐</span><span>Сменить тему</span></button><div class="sidebar-bottom"><i class="pulse"></i><div><strong>Автономный режим</strong><small>Локальная панель оператора</small></div></div><div class="version">ПРОТОТИП · 0.2</div></aside>
+<div class="sidebar-overlay" data-close-menu></div><main class="main"><div class="mobilebar"><button class="icon-button menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><a class="mobile-brand mobile-brand-trigger" href="index.html"><img src="assets/loko-logo-mark.png" alt=""><span>ЛокоТопливо</span></a><button class="icon-button theme-toggle" type="button" aria-label="Сменить тему"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button></div>
+<div class="content">
+
+<section class="page-head"><div><div class="eyebrow">АНАЛИТИКА И СВОДКИ</div><h1>Отчёты</h1></div></section>
+<section class="report-grid">
+<article class="panel report-card"><span class="report-icon">↗</span><small>ПОКАЗАНИЯ ДАТЧИКОВ</small><h2>Динамика измерений</h2><div class="report-kpi" data-report-level>— мм</div><span class="status wait" data-report-level-status>Нет данных</span></article>
+<article class="panel report-card"><span class="report-icon teal">Σ</span><small>РАСЧЁТНЫЙ ОБЪЁМ</small><h2>Изменение объёма топлива</h2><div class="report-kpi" data-report-volume>— л</div><span class="status wait" data-report-volume-status>Нет данных</span></article>
+</section>
+<section class="panel page-panel reports-output">
+  <div class="section-head"><div><small>АНАЛИТИКА</small><h2>График измерений</h2></div><span class="status wait" data-report-count>Нет записей</span></div>
+  <div class="report-chart" data-report-chart><div class="empty-state"><span class="empty-symbol">▤</span><b>Пока нет данных для отчёта</b><small>Добавьте демонстрационные измерения через Alt + клик по логотипу.</small></div></div>
+  <div class="report-summary" data-report-summary><span>Выберите период и сформируйте отчёт после добавления тестовых измерений.</span></div>
+</section>
+<section class="panel page-panel">
+  <div class="section-head"><div><small>ПАРАМЕТРЫ ОТЧЁТА</small><h2>Выбор периода</h2></div></div>
+  <div class="report-controls"><label>Начало периода<input type="date" id="reportStart"></label><label>Конец периода<input type="date" id="reportEnd"></label><button class="button" type="button" id="makeReport">Сформировать отчёт</button><button class="button button-secondary" type="button" id="exportPdf" disabled>Скачать PDF</button><button class="button button-secondary" type="button" id="exportReport">Скачать CSV</button><span class="status wait report-action-status" data-report-action aria-live="polite">Отчёт не сформирован</span></div>
+  
+</section>
+<footer class="footer"><span>ЛокоТопливо · Система мониторинга уровня топлива</span><span>Локальный интерфейс · Прототип 0.2</span></footer></div></main></div><script src="app.js?v=0.10"></script></body></html>
